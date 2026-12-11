@@ -35,6 +35,18 @@ The goal is simple: document what actually works on this machine, explain how it
 - **Update automation:** scheduled maintenance, package safeguards, host reboot and CPU-governor configuration, plus separate LXC update routines.
 - **Jellyfin:** installation, screenshot-derived QSV settings, AV1 decode and Proxmox-side GPU validation for the DXP6800 Pro.
 
+## Related project: generic Proxmox toolkit
+
+For reusable, hardware-agnostic host maintenance and homelab operations, see the separate **[Proxmox Homelab Toolkit](https://github.com/78v5/Proxmox-Homelab-Toolkit)**.
+
+The toolkit covers general Proxmox host checks, CPU-policy reporting, ZFS health reporting, reboot status, APT simulation and interactive update safeguards, plus backup, networking, security and automation guidance. It does not assume UGREEN-specific hardware.
+
+The two repositories are maintained as siblings:
+- **This repository:** DXP6800 Pro hardware-specific tests, sensors, fans, LEDs, thermal changes and host implementation notes.
+- **Proxmox Homelab Toolkit:** portable host procedures and scripts intended to be useful across different Proxmox systems.
+
+The generic toolkit is currently private and in early development. Its scripts have passed syntax checks, but real-host compatibility testing is still outstanding.
+
 ## How to read these notes
 
 The labels are intentionally simple. They tell you how much confidence to put in a section before you copy a command or change something important.
