@@ -1,0 +1,25 @@
+# Secrets and host-specific material
+.env
+.env.*
+*.pem
+*.key
+id_*
+*_secret*
+*_credentials*
+
+# Runtime data and logs
+*.log
+*.journal
+*.pcap
+
+# Local backups / captures
+*.bak
+*.orig
+*.distrib
+host-inventory*
+audit-report*
+
+# Editor / OS noise
+.DS_Store
+.idea/
+.vscode/

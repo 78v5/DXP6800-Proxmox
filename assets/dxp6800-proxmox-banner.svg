@@ -1,0 +1,225 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="480" viewBox="0 0 1600 480" role="img" aria-labelledby="title desc">
+  <title id="title">UGREEN 6800 ProXMOX</title>
+  <desc id="desc">A six-bay UGREEN NAS meets Proxmox VE in a playful dark homelab banner. The wordmark keeps UGREEN 6800 Pro intact and appends XMOX in orange.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#08111c"/>
+      <stop offset=".52" stop-color="#111d2a"/>
+      <stop offset="1" stop-color="#050b12"/>
+    </linearGradient>
+    <linearGradient id="green" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#86efac"/>
+      <stop offset=".55" stop-color="#22c55e"/>
+      <stop offset="1" stop-color="#15803d"/>
+    </linearGradient>
+    <linearGradient id="orange" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#fde68a"/>
+      <stop offset=".5" stop-color="#f97316"/>
+      <stop offset="1" stop-color="#ea580c"/>
+    </linearGradient>
+    <linearGradient id="metal" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#41566b"/>
+      <stop offset=".32" stop-color="#1b2a3a"/>
+      <stop offset="1" stop-color="#0b121b"/>
+    </linearGradient>
+    <linearGradient id="drive" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#26384a"/>
+      <stop offset="1" stop-color="#0c1723"/>
+    </linearGradient>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M32 0H0V32" fill="none" stroke="#93c5fd" stroke-opacity=".055"/>
+    </pattern>
+    <filter id="softglow" x="-60%" y="-60%" width="220%" height="220%">
+      <feGaussianBlur stdDeviation="9" result="blur"/>
+      <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <filter id="shadow" x="-30%" y="-30%" width="160%" height="170%">
+      <feGaussianBlur in="SourceAlpha" stdDeviation="12"/>
+      <feOffset dy="12"/>
+      <feComponentTransfer><feFuncA type="linear" slope=".45"/></feComponentTransfer>
+      <feMerge><feMergeNode/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+
+  <rect width="1600" height="480" rx="28" fill="url(#bg)"/>
+  <rect width="1600" height="480" rx="28" fill="url(#grid)"/>
+  <circle cx="250" cy="225" r="220" fill="#22c55e" opacity=".055"/>
+  <circle cx="250" cy="225" r="185" fill="none" stroke="#4ade80" stroke-opacity=".22" stroke-width="2" stroke-dasharray="3 11"/>
+  <path d="M0 416H1600" stroke="#4ade80" stroke-opacity=".22"/>
+  <path d="M0 425H1600" stroke="#f97316" stroke-opacity=".13"/>
+
+  <!-- Subtle circuit paths tie the NAS and wordmark together. -->
+  <g fill="none" stroke-width="2">
+    <path d="M440 94H476V66H514" stroke="#4ade80" stroke-opacity=".55"/>
+    <path d="M438 345H470V378H520" stroke="#22d3ee" stroke-opacity=".45"/>
+    <path d="M1398 83H1468V112H1540" stroke="#f97316" stroke-opacity=".45"/>
+    <path d="M1370 364H1470V337H1540" stroke="#f97316" stroke-opacity=".35"/>
+  </g>
+  <g fill="#4ade80" filter="url(#softglow)">
+    <circle cx="514" cy="66" r="4"/>
+    <circle cx="520" cy="378" r="4"/>
+  </g>
+  <g fill="#fb923c" filter="url(#softglow)">
+    <circle cx="1540" cy="112" r="4"/>
+    <circle cx="1540" cy="337" r="4"/>
+  </g>
+
+  <!-- Six-bay NAS illustration: original vector artwork, not a hardware photograph. -->
+  <g transform="translate(52 54)" filter="url(#shadow)">
+    <path d="M33 8H345Q370 8 370 34V347Q370 373 345 373H33Q8 373 8 347V34Q8 8 33 8Z" fill="url(#metal)" stroke="#66849a" stroke-width="2"/>
+    <path d="M24 24H350V355H24Z" rx="15" fill="#0b1520" stroke="#8ba1b5" stroke-opacity=".38"/>
+    <path d="M42 40H332V78H42Z" rx="8" fill="#142438"/>
+    <circle cx="62" cy="59" r="5" fill="#4ade80" filter="url(#softglow)"/>
+    <circle cx="80" cy="59" r="5" fill="#22d3ee"/>
+    <text x="315" y="63" text-anchor="end" fill="#9fb4c5" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" letter-spacing="2">DXP / SIX-BAY</text>
+
+    <g transform="translate(42 92)">
+      <g transform="translate(0 0)">
+          <rect x="0" y="0" width="42" height="225" rx="6" fill="url(#drive)" stroke="#496174" stroke-width="1.3"/>
+          <rect x="4" y="7" width="34" height="191" rx="4" fill="#152538" stroke="#31465a" stroke-opacity=".7"/>
+          <path d="M10 19H32M10 27H32M10 35H32" stroke="#5b7286" stroke-width="1.6" stroke-linecap="round"/>
+          <circle cx="21" cy="83" r="9" fill="#0a111a" stroke="#4ade80" stroke-width="1.7"/>
+          <circle cx="21" cy="83" r="2.8" fill="#4ade80" filter="url(#softglow)"/>
+          <path d="M11 174H31" stroke="#53697d" stroke-width="2" stroke-linecap="round"/>
+          <rect x="8" y="207" width="26" height="11" rx="3" fill="#0b121b" stroke="#50677a"/>
+          <text x="21" y="163" text-anchor="middle" fill="#92a8ba" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11">01</text>
+        </g><g transform="translate(47 0)">
+          <rect x="0" y="0" width="42" height="225" rx="6" fill="url(#drive)" stroke="#496174" stroke-width="1.3"/>
+          <rect x="4" y="7" width="34" height="191" rx="4" fill="#152538" stroke="#31465a" stroke-opacity=".7"/>
+          <path d="M10 19H32M10 27H32M10 35H32" stroke="#5b7286" stroke-width="1.6" stroke-linecap="round"/>
+          <circle cx="21" cy="83" r="9" fill="#0a111a" stroke="#22d3ee" stroke-width="1.7"/>
+          <circle cx="21" cy="83" r="2.8" fill="#22d3ee" filter="url(#softglow)"/>
+          <path d="M11 174H31" stroke="#53697d" stroke-width="2" stroke-linecap="round"/>
+          <rect x="8" y="207" width="26" height="11" rx="3" fill="#0b121b" stroke="#50677a"/>
+          <text x="21" y="163" text-anchor="middle" fill="#92a8ba" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11">02</text>
+        </g><g transform="translate(94 0)">
+          <rect x="0" y="0" width="42" height="225" rx="6" fill="url(#drive)" stroke="#496174" stroke-width="1.3"/>
+          <rect x="4" y="7" width="34" height="191" rx="4" fill="#152538" stroke="#31465a" stroke-opacity=".7"/>
+          <path d="M10 19H32M10 27H32M10 35H32" stroke="#5b7286" stroke-width="1.6" stroke-linecap="round"/>
+          <circle cx="21" cy="83" r="9" fill="#0a111a" stroke="#4ade80" stroke-width="1.7"/>
+          <circle cx="21" cy="83" r="2.8" fill="#4ade80" filter="url(#softglow)"/>
+          <path d="M11 174H31" stroke="#53697d" stroke-width="2" stroke-linecap="round"/>
+          <rect x="8" y="207" width="26" height="11" rx="3" fill="#0b121b" stroke="#50677a"/>
+          <text x="21" y="163" text-anchor="middle" fill="#92a8ba" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11">03</text>
+        </g><g transform="translate(141 0)">
+          <rect x="0" y="0" width="42" height="225" rx="6" fill="url(#drive)" stroke="#496174" stroke-width="1.3"/>
+          <rect x="4" y="7" width="34" height="191" rx="4" fill="#152538" stroke="#31465a" stroke-opacity=".7"/>
+          <path d="M10 19H32M10 27H32M10 35H32" stroke="#5b7286" stroke-width="1.6" stroke-linecap="round"/>
+          <circle cx="21" cy="83" r="9" fill="#0a111a" stroke="#22d3ee" stroke-width="1.7"/>
+          <circle cx="21" cy="83" r="2.8" fill="#22d3ee" filter="url(#softglow)"/>
+          <path d="M11 174H31" stroke="#53697d" stroke-width="2" stroke-linecap="round"/>
+          <rect x="8" y="207" width="26" height="11" rx="3" fill="#0b121b" stroke="#50677a"/>
+          <text x="21" y="163" text-anchor="middle" fill="#92a8ba" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11">04</text>
+        </g><g transform="translate(188 0)">
+          <rect x="0" y="0" width="42" height="225" rx="6" fill="url(#drive)" stroke="#496174" stroke-width="1.3"/>
+          <rect x="4" y="7" width="34" height="191" rx="4" fill="#152538" stroke="#31465a" stroke-opacity=".7"/>
+          <path d="M10 19H32M10 27H32M10 35H32" stroke="#5b7286" stroke-width="1.6" stroke-linecap="round"/>
+          <circle cx="21" cy="83" r="9" fill="#0a111a" stroke="#4ade80" stroke-width="1.7"/>
+          <circle cx="21" cy="83" r="2.8" fill="#4ade80" filter="url(#softglow)"/>
+          <path d="M11 174H31" stroke="#53697d" stroke-width="2" stroke-linecap="round"/>
+          <rect x="8" y="207" width="26" height="11" rx="3" fill="#0b121b" stroke="#50677a"/>
+          <text x="21" y="163" text-anchor="middle" fill="#92a8ba" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11">05</text>
+        </g><g transform="translate(235 0)">
+          <rect x="0" y="0" width="42" height="225" rx="6" fill="url(#drive)" stroke="#496174" stroke-width="1.3"/>
+          <rect x="4" y="7" width="34" height="191" rx="4" fill="#152538" stroke="#31465a" stroke-opacity=".7"/>
+          <path d="M10 19H32M10 27H32M10 35H32" stroke="#5b7286" stroke-width="1.6" stroke-linecap="round"/>
+          <circle cx="21" cy="83" r="9" fill="#0a111a" stroke="#22d3ee" stroke-width="1.7"/>
+          <circle cx="21" cy="83" r="2.8" fill="#22d3ee" filter="url(#softglow)"/>
+          <path d="M11 174H31" stroke="#53697d" stroke-width="2" stroke-linecap="round"/>
+          <rect x="8" y="207" width="26" height="11" rx="3" fill="#0b121b" stroke="#50677a"/>
+          <text x="21" y="163" text-anchor="middle" fill="#92a8ba" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11">06</text>
+        </g>
+    </g>
+    <path d="M42 330H332" stroke="#354d60"/>
+    <text x="187" y="350" text-anchor="middle" fill="#7891a4" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10" letter-spacing="3">SPINNING, NOT SMOKING</text>
+    <path d="M8 385H370" stroke="#4ade80" stroke-opacity=".5" stroke-width="3"/>
+  </g>
+
+  <!-- Wordmark: the model's "Pro" stays attached; XMOX is the Proxmox wink. -->
+  <g>
+    <text x="492" y="94" fill="#8ca1b4" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="15" letter-spacing="5">UGREEN NASYNC  /  HOMELAB FIELD NOTES</text>
+    <text x="488" y="194" font-family="Inter, ui-sans-serif, system-ui, sans-serif" font-size="77" font-weight="850" letter-spacing="-2" textLength="1025" lengthAdjust="spacingAndGlyphs"><tspan fill="#f8fafc">UGREEN 6800 </tspan><tspan fill="url(#green)">Pro</tspan><tspan fill="url(#orange)">XMOX</tspan></text>
+    <path d="M494 216H1518" stroke="#33485a" stroke-width="2"/>
+    <path d="M494 216H795" stroke="url(#green)" stroke-width="3"/>
+    <path d="M1318 216H1518" stroke="url(#orange)" stroke-width="3"/>
+    <text x="494" y="260" fill="#d2dee8" font-family="Inter, ui-sans-serif, system-ui, sans-serif" font-size="26" font-weight="550">DXP6800 Pro</text>
+    <text x="680" y="260" fill="#4ade80" font-family="Inter, ui-sans-serif, system-ui, sans-serif" font-size="26" font-weight="700">×</text>
+    <text x="714" y="260" fill="#d2dee8" font-family="Inter, ui-sans-serif, system-ui, sans-serif" font-size="26" font-weight="550">Proxmox VE</text>
+    <text x="915" y="260" fill="#647b8d" font-family="Inter, ui-sans-serif, system-ui, sans-serif" font-size="23">|</text>
+    <text x="945" y="260" fill="#94a3b8" font-family="Inter, ui-sans-serif, system-ui, sans-serif" font-size="23">Homelab edition</text>
+  </g>
+
+  <!-- Feature strip -->
+  <g transform="translate(492 294)">
+    <g font-family="Inter, ui-sans-serif, system-ui, sans-serif" text-anchor="middle">
+      <g transform="translate(0 0)">
+        <rect width="145" height="57" rx="12" fill="#12241f" stroke="#2c7652"/>
+        <path d="M21 17V36M15 27H27M21 12V17M21 36V42" stroke="#4ade80" stroke-width="2.5" stroke-linecap="round"/>
+        <text x="88" y="35" fill="#d8e5ee" font-size="15" font-weight="600">Monitoring</text>
+      </g>
+      <g transform="translate(157 0)">
+        <rect width="135" height="57" rx="12" fill="#12241f" stroke="#2c7652"/>
+        <path d="M19 18C28 8 36 25 27 30C19 35 10 20 19 18ZM27 30L34 42" stroke="#4ade80" stroke-width="2.4" fill="none" stroke-linecap="round"/>
+        <text x="84" y="35" fill="#d8e5ee" font-size="15" font-weight="600">Fans</text>
+      </g>
+      <g transform="translate(304 0)">
+        <rect width="148" height="57" rx="12" fill="#12241f" stroke="#2c7652"/>
+        <ellipse cx="25" cy="19" rx="10" ry="5" fill="none" stroke="#4ade80" stroke-width="2"/>
+        <path d="M15 19V37C15 43 35 43 35 37V19" fill="none" stroke="#4ade80" stroke-width="2"/>
+        <text x="93" y="35" fill="#d8e5ee" font-size="15" font-weight="600">Storage / ZFS</text>
+      </g>
+      <g transform="translate(464 0)">
+        <rect width="133" height="57" rx="12" fill="#12241f" stroke="#2c7652"/>
+        <rect x="14" y="13" width="26" height="25" rx="5" fill="none" stroke="#4ade80" stroke-width="2"/>
+        <path d="M24 19L33 25L24 31Z" fill="#4ade80"/>
+        <text x="87" y="35" fill="#d8e5ee" font-size="15" font-weight="600">Jellyfin</text>
+      </g>
+      <g transform="translate(609 0)">
+        <rect width="148" height="57" rx="12" fill="#12241f" stroke="#2c7652"/>
+        <path d="M30 14A14 14 0 0 0 17 26M17 26L17 17M17 26L26 26M17 35A14 14 0 0 0 31 23M31 23L31 32M31 23L22 23" fill="none" stroke="#4ade80" stroke-width="2.2" stroke-linecap="round"/>
+        <text x="97" y="35" fill="#d8e5ee" font-size="15" font-weight="600">Automation</text>
+      </g>
+      <g transform="translate(769 0)">
+        <rect width="142" height="57" rx="12" fill="#12241f" stroke="#2c7652"/>
+        <circle cx="27" cy="28" r="7" fill="none" stroke="#4ade80" stroke-width="2"/>
+        <circle cx="14" cy="15" r="4" fill="none" stroke="#4ade80" stroke-width="2"/>
+        <circle cx="40" cy="15" r="4" fill="none" stroke="#4ade80" stroke-width="2"/>
+        <path d="M20 22L17 18M34 22L37 18" stroke="#4ade80" stroke-width="2"/>
+        <text x="91" y="35" fill="#d8e5ee" font-size="15" font-weight="600">Tailscale</text>
+      </g>
+    </g>
+  </g>
+
+  <!-- Small homelab mascot: tuxedo penguin with an orange X badge. -->
+  <g transform="translate(1450 272)">
+    <ellipse cx="22" cy="94" rx="49" ry="9" fill="#000" opacity=".35"/>
+    <path d="M22 9C-8 9 -20 36 -20 66C-20 98 -1 112 22 112C45 112 64 98 64 66C64 36 52 9 22 9Z" fill="#08111b" stroke="#42576b" stroke-width="2"/>
+    <ellipse cx="22" cy="69" rx="25" ry="34" fill="#edf4f7"/>
+    <path d="M2 42Q22 28 42 42L38 53H6Z" fill="#08111b"/>
+    <circle cx="13" cy="49" r="4" fill="#08111b"/>
+    <circle cx="31" cy="49" r="4" fill="#08111b"/>
+    <path d="M14 58L22 64L30 58L22 72Z" fill="#f97316"/>
+    <path d="M-18 77Q-42 61 -47 78Q-43 96 -20 96M62 77Q86 61 91 78Q87 96 64 96" fill="#08111b" stroke="#42576b" stroke-width="2"/>
+    <path d="M4 104L-7 119L9 117L17 108M37 104L48 119L32 117L24 108" fill="#f59e0b"/>
+    <circle cx="22" cy="86" r="10" fill="#fb923c"/>
+    <path d="M15 86L29 86M22 79V93" stroke="#111827" stroke-width="2.4" stroke-linecap="round"/>
+  </g>
+
+  <!-- Compact status chips -->
+  <g transform="translate(492 374)" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="14" font-weight="600">
+    <rect x="0" y="0" width="190" height="35" rx="17.5" fill="#111d2b" stroke="#668195"/>
+    <circle cx="18" cy="17.5" r="5" fill="#f97316"/>
+    <text x="33" y="22" fill="#e2e8f0">PROXMOX VE 9.3.1</text>
+    <rect x="202" y="0" width="184" height="35" rx="17.5" fill="#10231b" stroke="#22c55e"/>
+    <circle cx="220" cy="17.5" r="5" fill="#4ade80"/>
+    <text x="235" y="22" fill="#dcfce7">DXP6800 PRO</text>
+    <rect x="398" y="0" width="125" height="35" rx="17.5" fill="#111d2b" stroke="#64748b"/>
+    <circle cx="416" cy="17.5" r="5" fill="#94a3b8"/>
+    <text x="431" y="22" fill="#e2e8f0">LINUX</text>
+    <rect x="535" y="0" width="138" height="35" rx="17.5" fill="#111d2b" stroke="#a78bfa"/>
+    <circle cx="553" cy="17.5" r="5" fill="#a78bfa"/>
+    <text x="568" y="22" fill="#ede9fe">MIT LICENSE</text>
+  </g>
+
+  <text x="1545" y="451" text-anchor="end" fill="#738699" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10" letter-spacing="2">UNOFFICIAL COMMUNITY HOMELAB PROJECT</text>
+</svg>
